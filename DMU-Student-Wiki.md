@@ -16,6 +16,8 @@
 - 개인
   - [KWG Github](https://github.com/wewe4917)
 - 포트폴리오 저장소
-  -  [KWG - Portfolio](https://github.com/wewe4917/Portfolio)
+  - [KWG - Portfolio](https://github.com/wewe4917/Portfolio)
+- 팀 프로젝트 저장소
+  - [DMU-GP-TEAM](https://github.com/CLO2437/Little-Tower-War)
 - Gh-pages 배포 (동아리 MARS)
   - [MARS-Web](https://wewe4917.github.io)
