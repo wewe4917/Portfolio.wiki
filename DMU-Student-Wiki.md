@@ -16,4 +16,4 @@
 - 개인
   - [KWG Github](https://github.com/wewe4917)
 - Gh-pages 배포 (동아리 MARS)
-  - [MARS-Web](wewe4917.github.io)
+  - [MARS-Web](https://wewe4917.github.io)
