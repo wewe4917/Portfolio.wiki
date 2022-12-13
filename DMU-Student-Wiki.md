@@ -14,4 +14,4 @@
 
 ## 개인 소개 및 저장소 소개
 - 개인
-  - <a href="[github.com/wewe4917](https://github.com/)"> KWG Github </a>
+  - <a href="github.com/wewe4917"> KWG Github </a>
