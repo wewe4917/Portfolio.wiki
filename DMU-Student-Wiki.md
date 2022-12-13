@@ -15,3 +15,5 @@
 ## 개인 소개 및 저장소 소개
 - 개인
   - <a href="github.com/wewe4917"> KWG Github </a>
+- Gh-pages 배포 (동아리 MARS)
+  - <a href="wewe4917.github.io"> MARS-Web </a>
